@@ -1,8 +1,6 @@
-# AWS
-## [EC2](https://github.com/ad-earth/BE-server/wiki/Ec2)
-##[HTTPS](https://github.com/ad-earth/BE-server/wiki/Https)
-### Library
-* [JWT](https://github.com/ad-earth/BE-server/wiki/Jwt)
-### DB
-### API
-# Troubleshooting
+# 광고지구 Backend Wiki
+* [AWS](https://github.com/ad-earth/BE-server/wiki/Aws)
+* [LIBRARY](https://github.com/ad-earth/BE-server/wiki/Library)
+* [DB](https://github.com/ad-earth/BE-server/wiki/Db)
+* [API](https://github.com/ad-earth/BE-server/wiki/API)
+* [Troubleshooting](https://github.com/ad-earth/BE-server/wiki/Troubleshooting)
