@@ -2,5 +2,6 @@
 * [AWS](https://github.com/ad-earth/BE-server/wiki/Aws)
 * [LIBRARY](https://github.com/ad-earth/BE-server/wiki/Library)
 * [DB](https://github.com/ad-earth/BE-server/wiki/Db)
-* [API](https://github.com/ad-earth/BE-server/wiki/API)
+* [DetailAPI](https://github.com/ad-earth/BE-server/wiki/DetailAPI)
+* [Error](https://github.com/ad-earth/BE-server/wiki/Error)
 * [Troubleshooting](https://github.com/ad-earth/BE-server/wiki/Troubleshooting)
