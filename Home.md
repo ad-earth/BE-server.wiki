@@ -1,1 +1,5 @@
-Welcome to the BE-server wiki!
+* [AWS](https://github.com/ad-earth/BE-server/wiki/Aws)
+* [Library](https://github.com/ad-earth/BE-server/wiki/Library)
+* [DB](https://github.com/ad-earth/BE-server/wiki/Db)
+* [API](https://github.com/ad-earth/BE-server/wiki/Api)
+* [ERROR](https://github.com/ad-earth/BE-server/wiki/Error)
