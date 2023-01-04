@@ -13,7 +13,7 @@
 Server와 X-Powered-By 헤더의 정보가 사라져 해커에게 제공될 수 있던 서버의 주요 정보가 대부분 사라졌다.
 헤더를 숨긴다고 하여 보안이 완벽한 것은 아니지만 잠재적으로 취약한 기술이 있는지 파악하는 것을 어렵게하여 공격의 전체적인 진행을 약간 늦추는 정도의 효과를 발휘한다.
 
-<img width="40%" src="https://user-images.githubusercontent.com/87823892/210496088-98dddc9c-ff82-44b3-9477-83620af8d072.png">
+<img width="60%" src="https://user-images.githubusercontent.com/87823892/210496088-98dddc9c-ff82-44b3-9477-83620af8d072.png">
 
 
 # morgan
